@@ -1,2 +1,2 @@
 # ProjectInfo
-"Hello Delta student".
+"Hello Delta student". Today we all have new learning chapter. 
